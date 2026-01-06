@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator | Premium UX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="A premium, glassmorphic, and high-performance calculator for modern users.">
+</head>
+<body>
+    <div class="background-circles">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+
+    <main class="calculator-wrapper">
+        <div class="calculator-card">
+            <header class="calculator-header">
+                <div class="dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <h1>CALC</h1>
+            </header>
+            
+            <div class="display-container">
+                <div id="prev-operation" class="prev-op"></div>
+                <div id="display" class="current-display">0</div>
+            </div>
+
+            <div class="keypad">
+                <button class="btn btn-util" onclick="clearDisplay()">AC</button>
+                <button class="btn btn-util" onclick="deleteLast()">DEL</button>
+                <button class="btn btn-op" onclick="appendOp('/')">÷</button>
+                <button class="btn btn-op" onclick="appendOp('*')">×</button>
+
+                <button class="btn" onclick="appendNum('7')">7</button>
+                <button class="btn" onclick="appendNum('8')">8</button>
+                <button class="btn" onclick="appendNum('9')">9</button>
+                <button class="btn btn-op" onclick="appendOp('-')">-</button>
+
+                <button class="btn" onclick="appendNum('4')">4</button>
+                <button class="btn" onclick="appendNum('5')">5</button>
+                <button class="btn" onclick="appendNum('6')">6</button>
+                <button class="btn btn-op" onclick="appendOp('+')">+</button>
+
+                <button class="btn" onclick="appendNum('1')">1</button>
+                <button class="btn" onclick="appendNum('2')">2</button>
+                <button class="btn" onclick="appendNum('3')">3</button>
+                <button class="btn btn-equal" onclick="calculate()">=</button>
+
+                <button class="btn btn-zero" onclick="appendNum('0')">0</button>
+                <button class="btn" onclick="appendNum('.')">.</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
